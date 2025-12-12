@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:3000",
+  baseURL: "https://artconnect-backend1-bg4wyeifz-favianalvinrs-projects.vercel.app/",
 });
 
 // Attach token when present. For FormData uploads, do NOT set Content-Type here
